@@ -1,0 +1,9 @@
+# Binaries
+noise_gen
+stb_demo
+
+# Images
+*.png
+
+# Build artifacts
+*.o
